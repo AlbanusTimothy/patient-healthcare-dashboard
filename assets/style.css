@@ -1,0 +1,178 @@
+
+/* ================================
+   GENERAL STYLING
+================================ */
+
+:root {
+    --primary-green: #198754;
+    --dark-green: #14532d;
+    --light-green: #e8f5e9;
+    --background: #f4f8f5;
+    --text-dark: #263b30;
+    --text-muted: #6b7c72;
+    --white: #ffffff;
+    --border: #e1ebe4;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text-dark);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.container-fluid {
+    padding: 30px;
+}
+
+/* ================================
+   DASHBOARD TITLE
+================================ */
+
+h1 {
+    color: var(--dark-green);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.8rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+/* ================================
+   SUMMARY SECTION
+================================ */
+
+.summary-div {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(20, 83, 45, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.summary-div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(20, 83, 45, 0.12);
+}
+
+.top-text {
+    color: var(--dark-green);
+    font-size: 1.8rem;
+    font-weight: 700;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================================
+   CARDS
+================================ */
+
+.card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(20, 83, 45, 0.06);
+    margin-bottom: 22px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(20, 83, 45, 0.10);
+}
+
+.card .card-body {
+    padding: 24px;
+}
+
+.card .card-title {
+    color: var(--dark-green);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* ================================
+   DROPDOWNS
+================================ */
+
+#gender-filter,
+#condition-filter {
+    margin-bottom: 15px;
+}
+
+#gender-filter .Select-control,
+#condition-filter .Select-control {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    min-height: 42px;
+}
+
+#gender-filter .Select-control:hover,
+#condition-filter .Select-control:hover {
+    border-color: var(--primary-green);
+}
+
+/* ================================
+   GRAPHS
+================================ */
+
+#age-distribution,
+#condition-distribution,
+#insurance-comparison,
+#billing-distribution,
+#admission-trends {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+/* ================================
+   RADIO ITEMS
+================================ */
+
+#chart-type {
+    color: var(--text-dark);
+    padding: 10px 0;
+}
+
+#chart-type label {
+    margin-right: 18px;
+    cursor: pointer;
+}
+
+/* ================================
+   SLIDER
+================================ */
+
+#billing-slider {
+    margin: 25px 10px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .top-text {
+        font-size: 1.4rem;
+    }
+
+    .card .card-body {
+        padding: 16px;
+    }
+}
